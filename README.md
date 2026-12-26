@@ -2,7 +2,7 @@
 ![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/Mnlk-kk/botarena-replayable-duel/rank.svg)
 ![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/Mnlk-kk/botarena-replayable-duel/reward.svg)
 
-Bounty: https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b
+[make.fun bounty](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
 # BotArena — Replayable Duel Arena
 
